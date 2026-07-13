@@ -3,9 +3,8 @@ import { useScrollReveal } from '@/hooks/useScrollReveal'
 
 const stats = [
   { value: '50+', label: 'Projects Delivered' },
-  { value: '2+', label: 'Years Experience' },
+  { value: '4+', label: 'Years Experience' },
   { value: '40k+', label: 'Views Generated' },
-  { value: '100%', label: 'Client Satisfaction' }
 ]
 
 export default function StatsSection() {

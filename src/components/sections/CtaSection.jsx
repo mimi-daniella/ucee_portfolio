@@ -61,7 +61,7 @@ export default function CtaSection() {
           transition={{ duration: 0.5, delay: 0.3 }}
         >
           <Link to="/contact" className="btn-primary">
-            Start a Project
+            Let's Work!
             <svg viewBox="0 0 24 24" className="w-4 h-4 fill-white" aria-hidden="true">
               <path d="M12 4l-1.4 1.4L16.2 11H4v2h12.2l-5.6 5.6L12 20l8-8-8-8z" />
             </svg>

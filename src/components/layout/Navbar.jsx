@@ -5,7 +5,7 @@ import { useNavScroll } from '@/hooks/useNavScroll'
 
 const navLinks = [
   { label: 'Home', path: '/' },
-  { label: 'Portfolio', path: '/portfolio' },
+  { label: 'My Works', path: '/portfolio' },
   { label: 'About', path: '/about' },
   { label: 'Contact', path: '/contact' },
 ]
@@ -51,7 +51,7 @@ export default function Navbar() {
             className="font-sora font-extrabold text-xl tracking-tight gradient-text-white"
             aria-label="RIO — Home"
           >
-            RIO
+            UC_ACE
           </Link>
 
           {/* Desktop links */}
@@ -68,26 +68,6 @@ export default function Navbar() {
               </li>
             ))}
           </ul>
-
-          {/* CTA */}
-          <Link
-            to="/contact"
-            className="hidden md:inline-flex items-center gap-2 px-5 py-2 rounded-full font-sora text-xs font-semibold text-white transition-all duration-300"
-            style={{
-              background: 'var(--accent)',
-              boxShadow: '0 0 20px rgba(124,58,237,0.3)',
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.background = 'var(--accent3)'
-              e.currentTarget.style.boxShadow = '0 0 30px rgba(168,85,247,0.5)'
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.background = 'var(--accent)'
-              e.currentTarget.style.boxShadow = '0 0 20px rgba(124,58,237,0.3)'
-            }}
-          >
-            Let's Work
-          </Link>
 
           {/* Hamburger */}
           <button
